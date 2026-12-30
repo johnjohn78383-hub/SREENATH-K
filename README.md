@@ -1,7 +1,6 @@
 # Sreenath K
 
 B.E. Computer Science and Engineering (Cyber Security), Karpagam Academy of Higher Education, Coimbatore (2024–2028).
-Student at Selfmade Ninja Academy (Cyber Mastery programme).
 
 ## Focus
 
